@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adil Kolachi – Full Stack Web Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1b1f2a;--muted:#5d6577;--accent:#4f46e5;--accent2:#06b6d4;--line:#e3e6ef;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e111a;--card:#171b27;--text:#eef0f7;--muted:#9aa3b8;--accent:#818cf8;--accent2:#22d3ee;--line:#262c3d}}
+:root[data-theme="dark"]{--bg:#0e111a;--card:#171b27;--text:#eef0f7;--muted:#9aa3b8;--accent:#818cf8;--accent2:#22d3ee;--line:#262c3d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font-family:'Poppins',system-ui,sans-serif;line-height:1.65}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:18px;justify-content:center;padding:12px 16px;z-index:5;overflow-x:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+section{max-width:900px;margin:0 auto;padding:56px 20px 8px}
+h2{font-size:26px;margin-bottom:22px}
+h2::after{content:"";display:block;width:48px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin-top:8px}
+.hero{text-align:center;padding-top:72px}
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font-size:44px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.hero h1{font-size:clamp(30px,7vw,46px)}
+.role{color:var(--accent);font-weight:600;margin:4px 0 12px}
+.hero p{color:var(--muted);max-width:560px;margin:0 auto 22px}
+.btn{display:inline-block;padding:11px 24px;border-radius:30px;font-weight:600;font-size:14px;text-decoration:none;margin:4px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.btn.o{background:none;border:2px solid var(--accent);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{background:var(--card);border:1px solid var(--line);padding:7px 16px;border-radius:30px;font-size:14px;font-weight:500}
+.tags span:hover{border-color:var(--accent);color:var(--accent)}
+.card h3{font-size:17px}.card small{color:var(--accent);font-weight:600}.card p{color:var(--muted);font-size:14px;margin-top:6px}
+.bar{height:8px;background:var(--line);border-radius:8px;margin:6px 0 14px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.row{display:flex;justify-content:space-between;font-size:14px;font-weight:500}
+.contact a{color:var(--text);text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:48px 16px 32px}
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+
+<section class="hero" id="home">
+  <div class="avatar">
+    <img src="image.jpg"style="width: 150px;" height="150px">
+  </div>
+  <h1>Adil Kolachi</h1>
+  <div class="role">Full Stack Web Developer</div>
+  <p>I build clean, responsive and user-friendly websites with HTML, CSS, JavaScript and Java.</p>
+  <a class="btn" href="#contact">Hire Me</a><a class="btn o" href="#skills">My Skills</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p style="font-size:15px;color:var(--text)">I’m an Information Technology student at the University of Sindh (Roll No: 2k24/IT/14) with a strong foundation in web development. I completed a web development course at NAVTTC, where I learned to build full stack applications. I enjoy turning designs into pixel-perfect, responsive layouts and I’m eager to grow by working in a collaborative team.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="tags" style="margin-bottom:24px"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Java</span><span>Node.js</span><span>Web Development</span><span>Full Stack</span><span>Responsive Design</span></div>
+  <div class="card">
+    <div class="row"><span>HTML &amp; CSS</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div>
+    <div class="row"><span>JavaScript</span><span>50%</span></div><div class="bar"><i style="width:50%"></i></div>
+    <div class="row"><span>Node.js</span><span>40%</span></div><div class="bar" style="margin-bottom:0"><i style="width:40%"></i></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience &amp; Training</h2>
+  <div class="card">
+    <h3>Web Development Course</h3><small>NAVTTC</small>
+    <p>Hands-on training in modern web development covering front-end and full stack concepts: HTML, CSS, JavaScript and building complete web applications.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card"><small>Currently Enrolled</small><h3>Bachelor’s in Information Technology</h3><p>University of Sindh · Roll No: 2k24/IT/14</p></div>
+    <div class="card"><small>2022 – 2023</small><h3>Intermediate (Pre-Engineering)</h3><p>Cadet College Larkana</p></div>
+    <div class="card"><small>2021 – 2022</small><h3>Matriculation (Science)</h3><p>Cadet College Larkana</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Languages &amp; Interests</h2>
+  <div class="tags"><span>English</span><span>Urdu</span><span>Sindhi</span><span>Sports</span><span>Reading</span><span>Gaming</span><span>Cooking</span></div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card contact">
+    <p style="margin:0 0 8px">📞 <a href="tel:+923203776920">+92 320 3776920</a></p>
+    <p style="margin:0 0 8px">✉️ <a href="mailto:adil329@gmail.com">adil329@gmail.com</a></p>
+    <p style="margin:0">📍 Mehar, Dadu, Sindh, Pakistan</p>
+  </div>
+</section>
+
+<footer>© 2026 Adil Kolachi · Built with HTML &amp; CSS</footer>
+</body>
+</html>
